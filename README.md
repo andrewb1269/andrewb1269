@@ -1,5 +1,7 @@
 # Hi, I’m Andrew Brandt 👋
 
+> 🌐 **Visit my website: [andrewbrandt.dev](https://andrewbrandt.dev)** — for more about me, what I’m working on, and how to get in touch.
+
 ## About Me
 
 [![Hedera logo](images/hedera-logo-24px.png)](https://github.com/hashgraph) Platform Engineer at [Hashgraph](https://www.hashgraph.com/) supporting [Hedera](https://github.com/hashgraph) network.
@@ -23,13 +25,3 @@
 Previous Github Account: [archived-andrewb1269-personal](https://github.com/archived-andrewb1269-personal)
 
 [![Hacktoberfest 2025](https://img.shields.io/badge/Hacktoberfest-2025-orange?logo=hackthebox&logoColor=white)](https://hacktoberfest.com/)
-
-## Everything Else
-
-💵 Personal Finance Nerd
-
-📚 Book Lover on Goodreads: [andrewb1269](https://www.goodreads.com/andrewb1269)
-
-🦋 Find me on BlueSky: [andrewb1269](https://bsky.app/profile/andrewb1269.bsky.social)
-
-🏃 Trail Runner
